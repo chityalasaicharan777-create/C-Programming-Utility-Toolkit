@@ -1,0 +1,16 @@
+
+# Compiled executable
+src/toolkit.exe
+
+# Student data and backups
+data/*.txt
+
+# Temporary files
+*.tmp
+data/temp.txt
+
+# IDE files
+.vscode/
+
+# Backup files
+*.bak
