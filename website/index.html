@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="C Programming Utility Toolkit - A collection of five command-line utilities built using core C programming concepts.">
+    <title>C Programming Utility Toolkit</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1020;
+            color: #f5f7ff;
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #111a30;
+        }
+
+        header h2 {
+            color: #66e3c4;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .hero {
+            padding: 100px 8%;
+            text-align: center;
+            background: linear-gradient(135deg, #152746, #102d35);
+        }
+
+        .hero h1 {
+            font-size: clamp(32px, 5vw, 52px);
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #66e3c4;
+        }
+
+        .hero p {
+            max-width: 700px;
+            margin: 0 auto 30px;
+            color: #c4cbd9;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            margin: 6px;
+            border-radius: 8px;
+            background: #66e3c4;
+            color: #07131a;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn.secondary {
+            background: transparent;
+            border: 1px solid #66e3c4;
+            color: #66e3c4;
+        }
+
+        section {
+            padding: 65px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 35px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+        }
+
+        .card {
+            background: #151f35;
+            padding: 25px;
+            border: 1px solid #283650;
+            border-radius: 14px;
+        }
+
+        .card h3 {
+            color: #66e3c4;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #c4cbd9;
+        }
+
+        .about {
+            background: #111a30;
+            text-align: center;
+        }
+
+        .about p {
+            max-width: 800px;
+            margin: auto;
+            color: #c4cbd9;
+        }
+
+        .tech {
+            text-align: center;
+        }
+
+        .tech span {
+            display: inline-block;
+            padding: 10px 18px;
+            margin: 8px;
+            border: 1px solid #66e3c4;
+            border-radius: 20px;
+            color: #66e3c4;
+        }
+
+        footer {
+            padding: 25px;
+            text-align: center;
+            background: #070b15;
+            color: #aab4c5;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .hero {
+                padding: 70px 6%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>C Utility Toolkit</h2>
+    <nav>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="#technology">Technology</a>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+        <h1>Explore the <span>C Programming</span> Utility Toolkit</h1>
+
+        <p>
+            A beginner-friendly, menu-driven command-line application
+            featuring five useful utilities built with core C programming concepts.
+        </p>
+
+        <a class="btn"
+           href="https://github.com/chityalasaicharan777-create/C-Programming-Utility-Toolkit"
+           target="_blank" rel="noopener noreferrer">
+            View Source Code
+        </a>
+
+        <a class="btn secondary" href="#features">
+            Explore Features
+        </a>
+    </section>
+
+    <section id="features">
+        <h2 class="section-title">Project Features</h2>
+
+        <div class="cards">
+            <article class="card">
+                <h3>01. Calculator</h3>
+                <p>
+                    Perform addition, subtraction, multiplication
+                    and division with division-by-zero validation.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>02. Array Analyzer</h3>
+                <p>
+                    Analyze integer arrays by calculating sum,
+                    average, minimum and maximum values.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>03. String Utility</h3>
+                <p>
+                    Calculate string length, reverse strings,
+                    check palindromes and count vowels and consonants.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>04. Pointer Utility</h3>
+                <p>
+                    Explore pointer information, swap numbers
+                    and perform addition using pointers.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>05. Student Manager</h3>
+                <p>
+                    Add, view, search and delete student records
+                    with permanent file storage.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2 class="section-title">About the Project</h2>
+
+        <p>
+            The C Programming Utility Toolkit was developed as a
+            practical programming project for the CodeLens Core C
+            and Operating Systems virtual internship. It demonstrates
+            modular programming, data processing, pointers, structures
+            and file handling through a collection of command-line utilities.
+        </p>
+    </section>
+
+    <section class="tech" id="technology">
+        <h2 class="section-title">Technologies & Concepts</h2>
+
+        <span>C Programming</span>
+        <span>GCC Compiler</span>
+        <span>Visual Studio Code</span>
+        <span>Functions</span>
+        <span>Arrays</span>
+        <span>Strings</span>
+        <span>Pointers</span>
+        <span>Structures</span>
+        <span>File Handling</span>
+    </section>
+</main>
+
+<footer>
+    <p>C Programming Utility Toolkit | CodeLens Internship Project</p>
+    <p>Built with C, HTML and CSS.</p>
+</footer>
+
+</body>
+</html>
